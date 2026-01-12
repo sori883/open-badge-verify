@@ -1,0 +1,30 @@
+{
+  "name": "open-badge-verify",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "tsx": "tsx",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.2",
+  "devDependencies": {
+    "@types/jsonld": "^1.5.15",
+    "@types/node": "^25.0.6",
+    "@types/png-chunks-extract": "^1.0.2",
+    "png-chunks-extract": "^1.0.0",
+    "sharp": "^0.34.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^3.0.0",
+    "@noble/hashes": "^2.0.1",
+    "jsonld": "^9.0.0",
+    "multiformats": "^13.4.2"
+  }
+}
